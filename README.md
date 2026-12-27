@@ -61,7 +61,9 @@ then log into a hyprland session.
 | `SUPER + C` | close window |
 | `SUPER + V` | toggle float |
 | `SUPER + F` | fullscreen |
-| `SUPER + L` | lock screen |
+| `SUPER + arrows` or `H J K L` | move focus |
+| `SUPER + ALT + L` | lock screen |
+| `SUPER + ALT + J` | toggle split direction |
 | `SUPER + S` | scratchpad |
 | `SUPER + [1-0]` | switch workspace |
 | `SUPER + SHIFT + [1-0]` | move window to workspace |
