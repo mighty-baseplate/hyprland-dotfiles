@@ -172,6 +172,7 @@
     "custom/media": {
         "format":      "{icon}  {text}",
         "return-type": "json",
+        "interval":    3,
         "max-length":  35,
         "format-icons": {
             "spotify": "",
