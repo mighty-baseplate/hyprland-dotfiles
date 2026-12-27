@@ -2,7 +2,9 @@
 
 my hyprland setup on arch. catppuccin mocha theme.
 
-![bar sits at the bottom of the screen, floating pill style]
+the bar sits at the bottom of the screen, floating pill style.
+
+> written for the hyprland releases of late 2025. newer ones changed the config format: 0.57 does not load `hyprland.conf` as it is.
 
 ## what's included
 
@@ -35,20 +37,23 @@ waybar/
 
 install on arch:
 ```sh
-sudo pacman -S hyprland waybar kitty swww wofi playerctl brightnessctl
-yay -S grimblast-git hyprlock safeeyes
+sudo pacman -S hyprland hyprlock waybar kitty awww wofi playerctl brightnessctl
+yay -S grimblast-git safeeyes
 ```
+
+swww is now called awww, on arch too. change `swww-daemon` to `awww-daemon` in `hyprland.conf` if you install that one.
 
 ## setup
 
 ```sh
-git clone https://github.com/mighty-baseplate/hyperland-rice
-cd hyperland-rice
+git clone https://github.com/mighty-baseplate/hyprland-dotfiles
+cd hyprland-dotfiles
 
 cp -r hypr ~/.config/
 cp -r waybar ~/.config/
-cp .zshrc ~/
 ```
+
+this overwrites your own hypr and waybar configs, so back them up first. `.zshrc` only loads `~/.local/bin/env`, add that line to yours if you need it.
 
 then log into a hyprland session.
 
